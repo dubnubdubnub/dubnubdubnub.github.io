@@ -8,4 +8,4 @@ resources:
 images:
 - name: ghcr.io/dubnubdubnub/portfolio
   newName: ghcr.io/dubnubdubnub/portfolio
-  newTag: 3aa8f6e85eef2bf11587b31c89c2da288e5f9655
+  newTag: 2ae0179de1e2ab7168a7579f169c9f9a611ba5ac
